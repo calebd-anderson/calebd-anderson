@@ -1,5 +1,5 @@
 # Hi, I'm Caleb! 👋
-### Full-Stack Engineer | Cloud-Native Architect | ML Enthusiast
+### Full-Stack Engineer | Scientific Computing | Application Security
 
 I specialize in building scalable, multi-service architectures that bridge the gap between complex data (Chemistry) and user-centric applications.
 
